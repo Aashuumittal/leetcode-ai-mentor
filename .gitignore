@@ -1,0 +1,18 @@
+# Compiled files from the Spring Boot backend
+mentor/target/
+mentor/.mvn/wrapper/maven-wrapper.jar
+
+# IDE files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# Log files
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db

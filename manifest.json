@@ -1,0 +1,34 @@
+{
+  "manifest_version": 3,
+  "name": "LeetCode Mentor",
+  "version": "1.0",
+  "description": "An AI-powered assistant for your LeetCode journey.",
+  "permissions": [
+    "storage",
+    "scripting"
+  ],
+  "host_permissions": [
+    "https://leetcode.com/problems/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["https://leetcode.com/problems/*"],
+      "js": ["content.js"]
+    }
+  ],
+  "web_accessible_resources": [
+    {
+      "resources": [
+        "chatbot.html",
+        "chatbot.css"
+      ],
+      "matches": ["https://leetcode.com/*"]
+    }
+  ],
+  "action": {
+    "default_title": "LeetCode Mentor"
+  }
+}
